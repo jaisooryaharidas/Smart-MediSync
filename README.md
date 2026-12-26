@@ -1,4 +1,4 @@
-# Smart MediSync ID System (web)
+# Smart MediSync System (web)
 
 Prescription photo → Google Gemini extraction → **you verify/edit** → medication schedule → reminders → history → adherence → caregiver view.
 
